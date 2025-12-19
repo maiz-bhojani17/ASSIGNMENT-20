@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+    font-weight: 900;
+}
+
+h2{
+    color: orangered;
+    text-shadow: 0 0 10px white;
+}
+
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    /* background: linear-gradient(to right, #ff512f, #dd2476); */
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    box-shadow: 0 0 20px blue;
+    border-radius: 15px;
+    width: 25em;
+    padding: 20px;
+    padding-bottom: 0;
+    
+background: linear-gradient(to right, #00c6ff, #0072ff);
+
+  /* background: linear-gradient(to right, red, yellow); */
+}
+
+
+
+input, button{
+    width: 90%;
+    margin: 10px 0;
+    padding: 10px;
+    border: solid black;
+}
+
+button{
+    background-color: red;
+    color: white;
+    width: 10em;
+    font-weight: bold;
+    font-size: medium;
+    border: solid black;
+    text-shadow: none;
+    cursor: pointer;
+}
+
+button:focus{
+    background-color: rgb(24, 160, 24); 
+    color:white;
+    font-size: medium;
+    font-weight: bold;
+    width: 10em;
+}
+
+input:focus{
+    background-color: rgb(177, 241, 177);
+    color: solid black;
+    font-weight: bold;
+    color: solid black;
+    box-shadow: 0 0 15px red;
+    border-radius: 10px;
+}
+
+p{
+    padding: 10px;
+    font-size: large;
+    color: solid black;
+    text-shadow: none;
+    text-align: center;
+    font-weight: bolder;
+}
+
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0; /* Removes margin in older Chrome versions */
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+  appearance: textfield; /* Standard property for modern browsers */
+}
